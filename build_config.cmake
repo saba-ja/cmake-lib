@@ -14,6 +14,8 @@ if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type" FORCE)
 endif()
 
+set(CMAKE_LINK_DEPENDS_USE_LINKER false CACHE BOOL false FORCE)
+
 if(CMAKE_BUILD_TYPE STREQUAL "Debug")
 
     add_compile_options(-g3 -O0)
